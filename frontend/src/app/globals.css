@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color Palette (Dark Mode Only) */
+  --color-bg: #1f1e1c;
+  --color-sidebar: #191816;
+  --color-card: #2a2926;
+  --color-border: #3a3833;
+  --color-text: #eceae3;
+  --color-muted: #9c988e;
+  --color-accent: #a5a1f5;
+  --color-on-accent: #1f1e1c;
+  --color-accent-soft: #32305a;
+  --color-user-bubble: #312f2b;
+  --color-warning-bg: #3a3020;
+  --color-warning-border: #5c4a24;
+  --color-warning-text: #f0cf85;
+  --color-highlight: #574a1e;
+
+  /* Typography */
+  --font-sans: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-lora), "Lora", ui-serif, Georgia, serif;
+
+  /* Radii */
+  --radius-control: 10px;
+  --radius-card: 14px;
+  --radius-composer: 20px;
+
+  /* Soft Shadows */
+  --shadow-soft: 0 4px 20px -2px rgba(0, 0, 0, 0.25), 0 1px 4px -1px rgba(0, 0, 0, 0.15);
+  --shadow-composer: 0 8px 30px -4px rgba(0, 0, 0, 0.35);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle dark scrollbars */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--color-border);
+  border-radius: 9999px;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-muted);
+}
+
+/* Highlighted citation excerpts */
+.excerpt-highlight {
+  background-color: var(--color-highlight);
+  color: var(--color-text);
+  padding: 0 3px;
+  border-radius: 3px;
+}

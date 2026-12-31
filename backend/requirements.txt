@@ -1,0 +1,33 @@
+# Web framework & server
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.12
+python-dotenv>=1.0.1
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+httpx>=0.27.2
+
+# Database & Vector Store
+supabase>=2.9.0
+weaviate-client>=4.9.0
+
+# Embeddings & Reranking
+fastembed>=0.3.6
+flashrank>=0.2.9
+
+# PDF Parsing (keep whichever one you use in app/ingestion/)
+pymupdf4llm>=0.0.17
+# docling>=2.0.0
+
+# LLMs (Groq <-> Gemini fallback)
+groq>=0.11.0
+google-genai>=0.3.0
+
+# Caching & Rate Limiting (Upstash Redis)
+upstash-redis>=1.1.0
+
+# Auth / JWT (if decoding tokens locally)
+PyJWT>=2.9.0
+
+# Observability / Tracing
+langfuse>=2.50.0
