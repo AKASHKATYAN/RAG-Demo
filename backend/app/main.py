@@ -54,6 +54,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:3000",
         "http://127.0.0.1:3000",
+        "rag-demo-git-main-sih-c1ad.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
