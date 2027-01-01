@@ -56,6 +56,7 @@ app.add_middleware(
         "http://127.0.0.1:3000",
         "https://rag-demo-git-main-sih-c1ad.vercel.app"
     ],
+    allow_origin_regex=r"https://.*\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
